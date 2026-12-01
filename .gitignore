@@ -21,3 +21,5 @@ Thumbs.db
 
 # Caches
 .cache/
+mpv/cache/
+mpv/watch_later/

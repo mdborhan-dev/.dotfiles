@@ -61,6 +61,11 @@ link_dir \
   "$DOTFILES/fastfetch" \
   "$HOME/.config/fastfetch"
 
+# mpv
+link_dir \
+  "$DOTFILES/mpv" \
+  "$HOME/.config/mpv"
+
 # Starship
 link_file \
   "$DOTFILES/starship/starship.toml" \

@@ -9,6 +9,7 @@ My personal Linux configuration files.
 - Starship
 - Zsh
 - Fastfetch
+- mpv
 
 ## Structure
 
@@ -19,6 +20,7 @@ dotfiles/
 ├── starship/
 ├── zsh/
 ├── fastfetch/
+├── mpv/
 ├── install.sh
 ├── README.md
 └── .gitignore
@@ -73,6 +75,14 @@ mv ~/.config/fastfetch ~/.config/fastfetch.backup 2>/dev/null
 ln -s ~/dotfiles/fastfetch ~/.config/fastfetch
 ```
 
+### mpv
+
+```bash
+mkdir -p ~/.config
+mv ~/.config/mpv ~/.config/mpv.backup 2>/dev/null
+ln -s ~/dotfiles/mpv ~/.config/mpv
+```
+
 ### Zsh
 
 ```bash
@@ -95,6 +105,7 @@ The repository is the source of truth for the configuration files.
 ~/.config/nvim          -> ~/dotfiles/nvim
 ~/.config/starship.toml -> ~/dotfiles/starship/starship.toml
 ~/.config/fastfetch   -> ~/dotfiles/fastfetch
+~/.config/mpv           -> ~/dotfiles/mpv
 ~/.zshrc                -> ~/dotfiles/zsh/.zshrc
 ```
 
