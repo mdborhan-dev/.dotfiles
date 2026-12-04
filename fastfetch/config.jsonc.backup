@@ -1,0 +1,172 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "logo": {
+    "type": "file-raw",
+    "source": "~/.config/fastfetch/ascii.txt",
+    "width": 40,
+    "height": 20,
+    "padding": {
+      "top": 1,
+      "right": 3,
+    },
+  },
+
+  "display": {
+    "separator": " ",
+  },
+
+  "modules": [
+    {
+      "type": "title",
+      "format": "{#38;2;166;227;161}{user-name}{#38;2;205;214;244}@{#38;2;137;180;250}{host-name}",
+    },
+    "break",
+
+    {
+      "type": "custom",
+      "format": "{#38;2;137;180;250}┌─ SOFTWARE ─────────────────────────",
+    },
+    {
+      "type": "os",
+      "key": "{#38;2;137;180;250}│ 󰣇 OS      ",
+      "keyColor": "38;2;137;180;250",
+    },
+    {
+      "type": "kernel",
+      "key": "{#38;2;137;180;250}│ 󰌢 Kernel  ",
+      "keyColor": "38;2;137;180;250",
+    },
+    {
+      "type": "packages",
+      "key": "{#38;2;137;180;250}│ 󰏖 Pkgs    ",
+      "keyColor": "38;2;137;180;250",
+    },
+    {
+      "type": "shell",
+      "key": "{#38;2;137;180;250}│ 󰆍 Shell   ",
+      "keyColor": "38;2;137;180;250",
+      "format": "{pretty-name} {version}",
+    },
+    {
+      "type": "de",
+      "key": "{#38;2;137;180;250}│ 󰧨 DE      ",
+      "keyColor": "38;2;137;180;250",
+      "format": "{pretty-name} {version}",
+    },
+    {
+      "type": "terminal",
+      "key": "{#38;2;137;180;250}│ 󰞷 Term    ",
+      "keyColor": "38;2;137;180;250",
+      "format": "{pretty-name} {version}",
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;137;180;250}└────────────────────────────────────",
+    },
+
+    {
+      "type": "custom",
+      "format": "{#38;2;203;166;247}┌─ HARDWARE ──────────────────────────",
+    },
+    {
+      "type": "host",
+      "key": "{#38;2;203;166;247}│ 󰌢 Host    ",
+      "keyColor": "38;2;203;166;247",
+    },
+    {
+      "type": "cpu",
+      "key": "{#38;2;203;166;247}│ 󰻠 CPU     ",
+      "keyColor": "38;2;203;166;247",
+      "temp": true,
+    },
+    {
+      "type": "cpuusage",
+      "key": "{#38;2;203;166;247}│ 󰓅 CPU Use ",
+      "keyColor": "38;2;203;166;247",
+    },
+    {
+      "type": "gpu",
+      "key": "{#38;2;203;166;247}│ 󰢮 GPU     ",
+      "keyColor": "38;2;203;166;247",
+    },
+    {
+      "type": "memory",
+      "key": "{#38;2;203;166;247}│ 󰍛 RAM     ",
+      "keyColor": "38;2;203;166;247",
+    },
+    {
+      "type": "swap",
+      "key": "{#38;2;203;166;247}│ 󰓡 Swap    ",
+      "keyColor": "38;2;203;166;247",
+    },
+    {
+      "type": "disk",
+      "key": "{#38;2;203;166;247}│ 󰋊 Disk    ",
+      "keyColor": "38;2;203;166;247",
+      "folders": ["/"],
+    },
+    {
+      "type": "display",
+      "key": "{#38;2;203;166;247}│ 󰍹 Screen  ",
+      "keyColor": "38;2;203;166;247",
+      "format": "{width}x{height} @ {refresh-rate}Hz",
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;203;166;247}└────────────────────────────────────",
+    },
+
+    {
+      "type": "custom",
+      "format": "{#38;2;137;220;235}   ┌─ NETWORK ───────────────────────────",
+    },
+    {
+      "type": "localip",
+      "key": "{#38;2;137;220;235}│ 󰩟 IP      ",
+      "keyColor": "38;2;137;220;235",
+      "showPrefixLen": false,
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;137;220;235}└────────────────────────────────────",
+    },
+
+    {
+      "type": "custom",
+      "format": "{#38;2;166;227;161}┌─ SESSION ───────────────────────────",
+    },
+    {
+      "type": "uptime",
+      "key": "{#38;2;166;227;161}│ 󰥔 Uptime  ",
+      "keyColor": "38;2;166;227;161",
+      "format": "{days}d {hours}h {minutes}m",
+    },
+    {
+      "type": "loadavg",
+      "key": "{#38;2;166;227;161}│ 󰓅 Load    ",
+      "keyColor": "38;2;166;227;161",
+    },
+    {
+      "type": "processes",
+      "key": "{#38;2;166;227;161}│ 󰘚 Procs   ",
+      "keyColor": "38;2;166;227;161",
+    },
+    {
+      "type": "battery",
+      "key": "{#38;2;166;227;161}│ 󰁹 Battery ",
+      "keyColor": "38;2;166;227;161",
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;166;227;161}└────────────────────────────────────",
+    },
+
+    "break",
+    {
+      "type": "colors",
+      "symbol": "circle",
+      "paddingLeft": 2,
+    },
+  ],
+}

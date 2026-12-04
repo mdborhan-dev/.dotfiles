@@ -2,10 +2,10 @@
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
 
   "logo": {
-    "type": "file-raw",
-    "source": "~/.config/fastfetch/ascii.txt",
-    "width": 40,
-    "height": 20,
+    "type": "kitty-icat",
+    "source": "~/.config/fastfetch/rei1.png",
+    "width": 50,
+    "height": 25,
     "padding": {
       "top": 1,
       "right": 3,
@@ -119,7 +119,7 @@
 
     {
       "type": "custom",
-      "format": "{#38;2;137;220;235}   ┌─ NETWORK ───────────────────────────",
+      "format": "{#38;2;137;220;235}┌─ NETWORK ───────────────────────────",
     },
     {
       "type": "localip",
