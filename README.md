@@ -86,6 +86,8 @@ ln -s ~/dotfiles/fastfetch ~/.config/fastfetch
 >   },
 > }
 > ```
+>
+> Also it the fastfetch config works perfectly with konsole, but kitty might have some problems when resizing window (logo get's misplaced). to fix that pres `f5` and logo will get placed correctly again
 
 ### mpv
 
