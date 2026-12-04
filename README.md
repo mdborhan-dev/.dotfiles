@@ -75,6 +75,18 @@ mv ~/.config/fastfetch ~/.config/fastfetch.backup 2>/dev/null
 ln -s ~/dotfiles/fastfetch ~/.config/fastfetch
 ```
 
+> [!NOTE]
+> To use ASCII art instead of a PNG, update your `logo` configuration to set `type` to `file-raw` and `source` to `~/.config/fastfetch/ascii.txt`:
+>
+> ```jsonc
+> {
+>   "logo": {
+>     "type": "file-raw",
+>     "source": "~/.config/fastfetch/ascii.txt",
+>   },
+> }
+> ```
+
 ### mpv
 
 ```bash
