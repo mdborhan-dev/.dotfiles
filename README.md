@@ -76,7 +76,7 @@ ln -s ~/dotfiles/fastfetch ~/.config/fastfetch
 ```
 
 > [!NOTE]
-> To use ASCII art instead of a PNG, update your `logo` configuration to set `type` to `file-raw` and `source` to `~/.config/fastfetch/ascii.txt`:
+> To use ASCII art instead of a PNG, rename config.jsonc.ascii to config.jsonc . To go back to png update your `logo` configuration to set `type` to `kitty-icat` and `source` to `~/.config/fastfetch/rei_clean.txt`:
 >
 > ```jsonc
 > {
@@ -87,7 +87,7 @@ ln -s ~/dotfiles/fastfetch ~/.config/fastfetch
 > }
 > ```
 >
-> Also it the fastfetch config works perfectly with konsole, but kitty might have some problems when resizing window (logo get's misplaced). to fix that pres `f5` and logo will get placed correctly again
+> Also it the fastfetch "png" config works perfectly with konsole, but kitty might have some problems when resizing window (logo get's misplaced). to fix that pres `f5` and logo will get placed correctly again (which will clean and reload your terminal)
 
 ### mpv
 
